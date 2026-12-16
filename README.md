@@ -1,5 +1,12 @@
 # ApexSim Engine
 
+ApexSim Engine is an experimental Java 21 discrete-event simulation prototype. It explores event scheduling, simulation-time progression, actor/event models, deterministic inputs, and audit-style serialization.
+
+## Scope and limitations
+
+This is a research prototype, not a validated high-throughput simulation framework. Concurrency behavior, deterministic replay across thread counts, snapshot correctness, and causality rules must be established by tests for the current implementation. No throughput figure is claimed without a reproducible benchmark, documented hardware, and workload definition.
+
+
 ApexSim Engine is a zero-dependency, high-performance Discrete Event Simulation (DES) framework written in Java 21. It is engineered specifically for systems engineers and simulation architects who require precise, deterministic timeline coordination, lock-free priority queue management for millions of concurrent events, and rigorous causality tracking without garbage collection overheads.
 
 ## Architecture
